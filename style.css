@@ -121,6 +121,7 @@ p { margin-top: 0; }
 .past-events { margin-top: 85px; }
 .past-events > .section-heading { margin-bottom: 30px; }
 .past-event-card { display: grid; grid-template-columns: minmax(260px, .8fr) 1.2fr; overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: #edf1e9; }
+.past-event-grid { display: grid; gap: 28px; }
 .past-event-poster { display: flex; align-items: center; justify-content: center; padding: 28px; background: #e1e8dc; }
 .past-event-poster img { display: block; width: 100%; max-width: 430px; max-height: 560px; object-fit: contain; border-radius: 8px; box-shadow: 0 14px 35px rgba(0,0,0,.13); }
 .past-event-content { padding: clamp(28px, 4vw, 52px); }
